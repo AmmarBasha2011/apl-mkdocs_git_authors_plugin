@@ -1,20 +1,20 @@
 {
-  "name": "mkdocs_git_authors_plugin",
-  "package": "mkdocs-git-authors-plugin",
-  "version": "1.0.0",
-  "title": "مكتبة mkdocs_git_authors_plugin — مكتبة mkdocs_git_authors_plugin للغة APL للغة APL",
-  "description": "مكتبة mkdocs_git_authors_plugin للغة APL. كلمات عربية للغة APL تلف حزمة mkdocs_git_authors_plugin.",
-  "entry": "mkdocs_git_authors_plugin_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mkdocs-git-authors-plugin"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mkdocs_git_authors_plugin"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mkdocs_git_authors_plugin"
+ "name": "mkdocs_git_authors_plugin",
+ "package": "mkdocs-git-authors-plugin",
+ "version": "1.0.0",
+ "title": "مكتبة mkdocs_git_authors_plugin للغة APL",
+ "description": "مكتبة mkdocs_git_authors_plugin للغة APL. كلمات عربية للغة APL تلف حزمة mkdocs_git_authors_plugin.",
+ "entry": "mkdocs_git_authors_plugin_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mkdocs-git-authors-plugin"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mkdocs_git_authors_plugin"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mkdocs_git_authors_plugin"
 }
